@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 156 120">
+  <defs>
+    <radialGradient id="surface" cx=".35" cy=".3" r=".76">
+      <stop stop-color="#fffef8"/><stop offset=".4" stop-color="#faf0d3"/>
+      <stop offset=".8" stop-color="#bc8b37"/><stop offset="1" stop-color="#946219"/>
+    </radialGradient>
+    <pattern id="etch" width="1.4" height="1.4" patternUnits="userSpaceOnUse" patternTransform="rotate(42)">
+      <path d="M0 0V1.4" stroke="#956018" stroke-width=".45"/>
+    </pattern>
+    <g id="node">
+      <circle r="10.7" fill="url(#surface)" stroke="#936418" stroke-width="1.1"/>
+      <circle r="9.3" fill="url(#etch)" stroke="#fff5de" stroke-width=".6"/>
+    </g>
+  </defs>
+  <path d="M13 48 78 15 143 48 116 105 42 105Z M13 48 116 105M42 105 143 48" fill="none" stroke="#9d691e" stroke-width="1.55"/>
+  <use href="#node" x="78" y="15"/><use href="#node" x="13" y="48"/><use href="#node" x="143" y="48"/><use href="#node" x="42" y="105"/><use href="#node" x="116" y="105"/>
+</svg>

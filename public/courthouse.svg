@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 156 120">
+  <defs>
+    <linearGradient id="gilt">
+      <stop stop-color="#ae7829"/><stop offset=".22" stop-color="#f7e7ba"/><stop offset=".42" stop-color="#fffdf2"/><stop offset=".74" stop-color="#e7c88e"/><stop offset="1" stop-color="#ae7929"/>
+    </linearGradient>
+    <pattern id="etch" width="2.2" height="2.2" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+      <path d="M0 0V2.2" stroke="#ac7620" stroke-width=".75"/>
+    </pattern>
+    <g id="column" fill="url(#gilt)" stroke="#9f6d24" stroke-width=".9">
+      <path d="M-5 50H5L6.3 97H-6.3Z"/>
+      <path d="M-3.3 51-4.3 96M-1.2 51-1.3 96M1.2 51 1.3 96M3.3 51 4.3 96" stroke-width=".75"/>
+      <path d="M-9 42H9V44H-9ZM-8 44H8Q8 47 5 49H-5Q-8 47-8 44ZM-6 49H6V51H-6ZM-7 96H7V98H-7ZM-8 98H8V100H-8ZM-9 100H9V102H-9Z"/>
+    </g>
+  </defs>
+  <g stroke="#956018" fill="#fff7e6" stroke-linejoin="round">
+    <path d="M7 33 78 6 149 33V37H7Z" stroke-width="1.4"/>
+    <path d="M7 33H149M12 32 78 8 144 32Z"/>
+    <path d="M24 30 78 11 132 30ZM10 37H146V40H10ZM13 40H143V42H13Z" fill="url(#etch)"/>
+    <path d="M10 102H146V105H10ZM7 105H149V108H7ZM4 108H152V112H4Z" fill="url(#gilt)"/>
+  </g>
+  <use href="#column" x="23"/><use href="#column" x="50.5"/><use href="#column" x="78"/><use href="#column" x="105.5"/><use href="#column" x="133"/>
+</svg>

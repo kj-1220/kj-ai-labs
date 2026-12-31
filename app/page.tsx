@@ -8,6 +8,7 @@ export default function Home() {
       <Header current="Home" />
       <main id="main">
         <section className="hero">
+          <span aria-hidden="true" className="globe" />
           <h1>Data Science.<br />Artificial Intelligence.<br />Applied Analytics.</h1>
           <Link className="explore" href="/projects">
             Explore projects

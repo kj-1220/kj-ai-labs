@@ -20,7 +20,7 @@ export function Header({ current }: { current: "Home" | "Projects" }) {
 }
 
 export function Illustration({ icon }: { icon: string }) {
-  return <span aria-hidden="true" className="illustration" style={{backgroundImage: "url(/" + icon + ".webp)"}} />;
+  return <span aria-hidden="true" className="illustration" style={{backgroundImage: "url(/" + icon + ".svg)"}} />;
 }
 
 export function ExternalLink({ url, children }: { url: string; children: ReactNode }) {
