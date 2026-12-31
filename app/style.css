@@ -12,7 +12,8 @@
 body, h1, h2, ul { margin: 0; padding: 0; }
 body {
   color: var(--ink);
-  background: var(--paper) radial-gradient(ellipse at top, #fffefb 0%, transparent 80%);
+  background: var(--paper) radial-gradient(ellipse at top, #fffefb 0%, transparent 80%) no-repeat;
+  min-height: 100svh;
   font-family: "Source Sans 3", sans-serif;
   -webkit-font-smoothing: antialiased;
 }
@@ -149,7 +150,8 @@ nav [aria-current] { font-weight: 700; }
   .hero { padding-block: 9vw 35vw; }
   .globe {
     inset: auto -23vw 0 auto; width: 77vw;
-    mask-image: linear-gradient(transparent,black 23%);
+    mask-image: linear-gradient(transparent,black 23%), linear-gradient(90deg,transparent,black 11%);
+    mask-composite: intersect;
   }
   .hero h1 { font-size: min(6.95vw,2.125rem); line-height: 1.32; }
   .hero h1::before { width: 18vw; height: 2px; margin-bottom: 5vw; }
