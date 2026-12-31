@@ -28,11 +28,12 @@ test("projects are grouped, complete and alphabetized", async () => {
   const lists = [...html.matchAll(/<ul>(.*?)<\/ul>/gs)].map(m =>
     [...m[1].matchAll(/<li>(.*?)<\/li>/gs)].map(row => row[1].replace(/<[^>]+>/g, ""))
   );
-  assert.deepEqual(lists.map(list => list.length), [1, 6, 2, 4]);
+  assert.deepEqual(lists.map(list => list.length), [1, 6, 2, 3]);
   for (const list of lists) {
     assert.deepEqual(list, list.toSorted((a,b) => a.localeCompare(b, "en")));
   }
-  assert.equal(new Set(lists.flat()).size, 13);
+  assert.equal(new Set(lists.flat()).size, 12);
+  assert.deepEqual(lists[3], ["Chief of Staff", "Multi-Agent Data Science Team", "Second Brain"]);
   assert.match(html, /<a[^>]+>KJ Tourney Lab/);
   assert.ok(!html.includes("Open app"));
 });
