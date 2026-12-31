@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
-import "@fontsource/libre-baskerville/latin-600.css";
-import "@fontsource/libre-baskerville/latin-400.css";
-import "@fontsource/source-sans-3/latin-400.css";
-import "@fontsource/source-sans-3/latin-700.css";
+import "@fontsource/newsreader/latin-600.css";
+import "@fontsource/newsreader/latin-500.css";
+import "@fontsource/dm-sans/latin-400.css";
+import "@fontsource/dm-sans/latin-600.css";
 import "./style.css";
 
 export const metadata: Metadata = {

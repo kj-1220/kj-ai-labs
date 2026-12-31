@@ -43,7 +43,6 @@ export const collections: Collection[] = [
     icon: "network",
     projects: [
       { name: "Chief of Staff" },
-      { name: "KitchenFlow" },
       { name: "Multi-Agent Data Science Team" },
       { name: "Second Brain" },
     ],
